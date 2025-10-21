@@ -1,0 +1,33 @@
+body {
+    font-family: Verdana;
+    background-color: white;
+    text-align: center;
+}
+
+header {
+    background-color: rgb(34, 29, 29);
+    color: white;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 5px;
+    text-decoration: none;
+}
+
+main {
+    margin: 20px;
+}
+
+img {
+    border: 1px solid black;
+    margin-top: 10px;
+}
+
+footer {
+    background-color: black;
+    color: rgb(54, 47, 47);
+    padding: 10px;
+}
+
